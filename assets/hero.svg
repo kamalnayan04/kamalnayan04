@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" role="img" aria-label="Kamal Nayan — Android Engineer">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3DDC84"/>
+      <stop offset="50%" stop-color="#00E5B0"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0; 0.4 0; -0.4 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="blob" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3DDC84" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3DDC84" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="0" fill="#0D1117"/>
+
+  <g opacity="0.9">
+    <ellipse cx="240" cy="120" rx="260" ry="200" fill="url(#blob)" filter="url(#soft)">
+      <animate attributeName="cx" values="240;360;240" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="120;90;120" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="240" rx="280" ry="220" fill="url(#blob2)" filter="url(#soft)">
+      <animate attributeName="cx" values="980;860;980" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="240;270;240" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <g stroke="#21262D" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="68" x2="1200" y2="68"/>
+    <line x1="0" y1="272" x2="1200" y2="272"/>
+  </g>
+
+  <g fill="#3DDC84" opacity="0.18" font-family="'Courier New',monospace" font-size="22">
+    <text x="120" y="300">&#123; &#125;</text>
+    <text x="1040" y="64">&lt;/&gt;</text>
+    <text x="1110" y="150">fun</text>
+    <text x="70" y="60">val</text>
+    <g>
+      <text x="900" y="300">●</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g transform="translate(600,150)" text-anchor="middle">
+    <text x="0" y="0" font-size="74" font-weight="700" fill="#E6EDF3" letter-spacing="1">
+      Kamal Nayan
+      <animate attributeName="opacity" values="0;1" dur="1s" begin="0.2s" fill="freeze"/>
+    </text>
+    <g opacity="0">
+      <rect x="-150" y="26" width="300" height="4" rx="2" fill="url(#accent)"/>
+      <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.9s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="scale" values="0 1; 1 1" additive="sum" dur="0.7s" begin="0.9s" fill="freeze"/>
+    </g>
+    <text x="0" y="74" font-size="26" font-weight="400" fill="#8B949E" letter-spacing="3">
+      ANDROID  ENGINEER  ·  KOTLIN  ·  COMPOSE
+      <animate attributeName="opacity" values="0;1" dur="1s" begin="1.2s" fill="freeze"/>
+    </text>
+  </g>
+
+  <rect x="0" y="300" width="1200" height="40" fill="url(#fade)"/>
+</svg>
