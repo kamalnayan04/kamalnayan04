@@ -121,34 +121,5 @@ Android engineer who cares about the **last 10%** — the frame drops, the edge 
 
 <br/>
 
-<!-- ░░░░░░░░░░░░░░░░░░  GITHUB STATS  ░░░░░░░░░░░░░░░░░░ -->
-<div align="center">
-
-### 📊 &nbsp;GitHub Stats
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kamalnayan04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=3DDC84&icon_color=2DD4BF&text_color=8B949E&ring_color=3DDC84" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalnayan04&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=3DDC84&text_color=8B949E" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=kamalnayan04&hide_border=true&background=0D1117&stroke=21262D&ring=3DDC84&fire=2DD4BF&currStreakLabel=3DDC84&sideLabels=8B949E&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dayLabels=8B949E" alt="GitHub streak" />
-
-</div>
-
-<br/>
-
-<!-- ░░░░░░░░░░░░░░░░░░  CONTRIBUTION SNAKE  ░░░░░░░░░░░░░░░░░░ -->
-<div align="center">
-
-### 🐍 &nbsp;Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kamalnayan04/kamalnayan04/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kamalnayan04/kamalnayan04/output/snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/kamalnayan04/kamalnayan04/output/snake-dark.svg" width="100%" />
-</picture>
-
-</div>
-
 <!-- ░░░░░░░░░░░░░░░░░░  FOOTER  ░░░░░░░░░░░░░░░░░░ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:2DD4BF&height=110&section=footer" alt="" width="100%" />
